@@ -1,0 +1,16 @@
+name: soccer_analytics
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - pymc>=5.20
+  - arviz>=0.13.0
+  - pandas=2.2.3
+  - scikit-learn=1.8.0
+  - matplotlib>=3.0
+  - seaborn>=0.12
+  - jupyter
+  - ipykernel
+  - pip
+  - pip:
+    - lifelines==0.30.3
