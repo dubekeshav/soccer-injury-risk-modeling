@@ -128,7 +128,7 @@ python soccer_analytics.py
 
 ## 📁 Data
 
-The raw data is sourced from [Transfermarkt](https://www.transfermarkt.com/) and is **not included** in this repository due to size and licensing.
+The raw data is sourced from [GitHub Dataset Repo](https://github.com/salimt/football-datasets) and is **not included** in this repository due to size and licensing.
 
 To reproduce this project, you will need three CSV files placed in the `data/` directory:
 - `player_profiles.csv` — player biographical data
@@ -159,7 +159,7 @@ pip install pandas numpy pymc arviz lifelines matplotlib seaborn
 
 ## 🙏 Acknowledgments
 
-- Data sourced from [Transfermarkt](https://www.transfermarkt.com/)
+- Data sourced from the following repo: [Github Dataset Repo](https://github.com/salimt/football-datasets)
 
 ---
 
@@ -167,30 +167,3 @@ pip install pandas numpy pymc arviz lifelines matplotlib seaborn
 
 This project is open source and available under the [MIT License](LICENSE).
 
-
-
-
-
-
-
-
-
-
-
-# Initialize git in your project folder
-git init
-
-# Add the remote repository (replace with YOUR repo URL)
-git remote add origin https://github.com/YOUR_USERNAME/soccer-injury-risk-modeling.git
-
-# Pull the README first (since you created it on GitHub)
-git pull origin main
-
-# Add all your project files
-git add .
-
-# Commit
-git commit -m "Add soccer player injury risk modeling project"
-
-# Push to GitHub
-git push -u origin main
